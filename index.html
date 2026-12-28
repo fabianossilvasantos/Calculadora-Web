@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Calculadora web simples com as quatro operações, porcentagem e suporte a teclado."
+    />
+    <meta name="theme-color" content="#0f172a" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Calculadora | Portfólio</title>
+    <script>
+      // Buffers calculator keys typed before React mounts; Calculator.tsx
+      // consumes and clears this queue synchronously on its first layout effect.
+      ;(function () {
+        var pending = []
+        window.__calculatorPendingKeys = pending
+        window.addEventListener('keydown', function (event) {
+          if (!window.__calculatorPendingKeys) return
+          if (event.ctrlKey || event.metaKey || event.altKey) return
+          pending.push(event.key)
+          if (pending.length > 100) pending.shift()
+        })
+      })()
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
