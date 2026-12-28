@@ -4,6 +4,8 @@ Uma calculadora de uma página só para contas do dia a dia, feita como projeto 
 
 <!-- Print ou GIF entra aqui quando existir: docs/screenshot.png ou docs/demo.gif. -->
 
+![alt text](image.png)
+
 ## O que ela faz
 
 - Quatro operações com precedência correta (`2 + 3 × 4 = 14`), decimais com vírgula ou ponto e porcentagem que segue o contexto (`200 + 10% = 220`, `200 × 10% = 20`).
