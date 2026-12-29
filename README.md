@@ -2,9 +2,7 @@
 
 Uma calculadora de uma página só para contas do dia a dia, feita como projeto de portfólio.
 
-<!-- Print ou GIF entra aqui quando existir: docs/screenshot.png ou docs/demo.gif. -->
-
-![alt text](image.png)
+![Tela da calculadora](image.png)
 
 ## O que ela faz
 
@@ -72,6 +70,10 @@ src/components/Calculator.tsx  tela e botões
 e2e/calculator.spec.ts         testes ponta a ponta (Playwright)
 docs/regras-de-calculo.md      regras de cálculo detalhadas
 ```
+
+## Versões
+
+O projeto usa [Versionamento Semântico](https://semver.org/lang/pt-BR/). As mudanças de cada versão estão no [CHANGELOG.md](CHANGELOG.md).
 
 ## Licença
 
